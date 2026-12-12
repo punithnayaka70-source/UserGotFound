@@ -1,0 +1,46 @@
+/gym.zip
+/gym/gym.zip
+/gym/.idea/
+/gym/target/
+
+# Local environment and credential files
+.env
+.env.*
+*.env
+*.env.*
+**/*credentials*
+**/*secrets*
+**/*passwords*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local-only Spring configuration that may contain credentials
+**/application-local.properties
+**/application-secret.properties
+**/application-secrets.properties
+
+# Database exports and backups; keep versioned Flyway migration SQL
+*backup*.sql*
+*dump*.sql*
+*.sql.gz
+*.dump
+*.bak
+*.backup
+
+# Build output and IDE files (any depth)
+target/
+dist/
+.idea/
+*.iml
+
+# Frontend
+node_modules/
+build/
+
+# OS
+Thumbs.db
+.DS_Store
+
+*.zip
